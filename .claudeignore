@@ -1,0 +1,39 @@
+# User-specific Xcode data
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# Build artifacts
+build/
+DerivedData/
+*.build/
+
+# Package Manager
+Pods/
+Carthage/
+.swiftpm/
+Packages/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Test artifacts
+*.gcno
+*.gcda
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output
